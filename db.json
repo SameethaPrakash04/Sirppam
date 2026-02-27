@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Admin",
+      "email": "admin04@gmail.com",
+      "password": "0106",
+      "phone": 6381446549,
+      "role": "admin"
+    },
+    {
+      "id": "user123",
+      "role": "user",
+      "email": "user@gmail.com",
+      "password": "12345",
+      "phone": "23437588"
+    },
+    {
+      "id": "user1234",
+      "role": "user",
+      "email": "sameethaprkash4@gmail.com",
+      "password": "12345",
+      "phone": "3266434"
+    },
+    {
+      "id": "user02",
+      "role": "user",
+      "email": "user@gmail.com",
+      "password": "12345",
+      "phone": "1234556789"
+    }
+  ],
+  "sculptures": [
+    {
+      "id": "scp-2",
+      "name": "sculptures",
+      "title": "Lord ",
+      "categories": "religious",
+      "prices": "200.00",
+      "rating": "4.6",
+      "imgPath": "https://m.media-amazon.com/images/I/41UB1G-f8+L._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "scp-3",
+      "name": "sculptures",
+      "title": "Jesus Christ and Mother Mary Idol Statue Sculpture - 5.75 inches ",
+      "categories": "religious",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/71wVN5foOsL._SX569_.jpg"
+    },
+    {
+      "id": "scp-4",
+      "name": "sculptures",
+      "title": "Umi Laxmi Ganesh Saraswati Idol Diya Oil Lamp Deepak ",
+      "categories": "religious",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/71BLT3SGlbL._SX466_.jpg"
+    },
+    {
+      "id": "scp-5",
+      "name": "sculptures",
+      "title": "Lord Krishna Brass Statue, Gold-Toned Decorative Flute Playing Idol",
+      "categories": "religious",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51jYcplPd5L._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "scp-6",
+      "name": "sculptures",
+      "title": "Golden 7 Running Horses Statue 19 Inch ",
+      "categories": "home-decor",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51lKHBOS2uL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "scp-7",
+      "name": "sculptures",
+      "title": "Basics Creative Resin Golden Reindeer Sculptures",
+      "categories": "home-decor",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/61K82n5tf3L._SX569_.jpg"
+    },
+    {
+      "id": "scp-8",
+      "name": "sculptures",
+      "title": "Person Reading a Book on Circular Base Abstract Statue ",
+      "categories": "home-decor",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/41WB5sj2tCL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "scp-9",
+      "name": "sculptures",
+      "title": "Two Moustaches Brass European Horse Carriage Showpiece",
+      "categories": "home-decor",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/4173-vo1A5L._SX300_SY300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "scp-10",
+      "name": "sculptures",
+      "title": "cute  gift.......",
+      "categories": "home-decor",
+      "prices": "566",
+      "rating": "4.7",
+      "imgPath": "https://m.media-amazon.com/images/I/41nOGVRLLfL._SY300_SX300_QL70_FMwebp_.jpg"
+    }
+  ],
+  "painting": [
+    {
+      "id": "pt-1",
+      "name": "painting",
+      "title": " HASTHIP ",
+      "categories": "acrylic",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51Ro1Fa5k4L._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "pt-2",
+      "name": "painting",
+      "title": "HASTHIP DIY Oil Painting, Paint by Numbers Kits,",
+      "categories": "oil",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51xUnRpxgTL._SX300_SY300_QL70_FMwebp_.jpg"
+    }
+  ],
+  "handicrafts": [
+    {
+      "id": "hc-1",
+      "name": "handicrafts",
+      "title": "Craftland",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51jiF2c+9lL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hc-2",
+      "name": "handicrafts",
+      "title": "Deer Head Wooden Handicrafts",
+      "categories": "wooden",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/41VNGumcwFL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hc-4",
+      "name": "handicrafts",
+      "title": "Handcrafted Terracotta Hanging Bell with Chain ",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/415CR0RVo9L._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hc-5",
+      "name": "handicrafts",
+      "title": "Nature Touch Handicrafts Handmade Terracotta Owl Statue",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/41IVj+R3+EL._SY300_SX300_QL70_FMwebp_.jpg"
+    }
+  ],
+  "homedecor": [
+    {
+      "id": "hd-1",
+      "name": "homedecor",
+      "title": "Mukherjee ",
+      "categories": "home-decor",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51X7zwz2tCL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hd-2",
+      "name": "homedecor",
+      "title": "Nature Touch Handicrafts Handmade Terracotta Owl Statue",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/41IVj+R3+EL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hd-3",
+      "name": "homedecor",
+      "title": "KYARA ARTS Wood Framed, Radha Krishna wall",
+      "categories": "acrylic",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/61J8TaOchuL._SY450_.jpg"
+    },
+    {
+      "id": "hd-4",
+      "name": "homedecor",
+      "title": "PAPER PLANE DESIGN Kerala Mural Art Indian",
+      "categories": "home-decor",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/81wKhJfNf3L._SY450_.jpg"
+    },
+    {
+      "id": "hd-5",
+      "name": "homedecor",
+      "title": "TIED RIBBONS Decorative Abstract Thinker Men Statue Set ",
+      "categories": "gift-sculptures",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "http://m.media-amazon.com/images/I/411ex0ExEgL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hd-7",
+      "name": "homedecor",
+      "title": "Mukherjee Handicrafts Terracotta Clay Lord Radha Krishna Statue",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/51X7zwz2tCL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hd-8",
+      "name": "homedecor",
+      "title": "Nature Touch Handicrafts Handmade Terracotta Owl Statue",
+      "categories": "clay",
+      "prices": "700.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/41IVj+R3+EL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "hd-9",
+      "name": "homedecor",
+      "title": "KYARA ARTS Wood Framed, Radha Krishna wall",
+      "categories": "acrylic",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/61J8TaOchuL._SY450_.jpg"
+    },
+    {
+      "id": "hd-10",
+      "name": "homedecor",
+      "title": "PAPER PLANE DESIGN Kerala Mural Art Indian",
+      "categories": "acrylic",
+      "prices": "600.00",
+      "rating": 4.5,
+      "imgPath": "https://m.media-amazon.com/images/I/81wKhJfNf3L._SY450_.jpg"
+    },
+    {
+      "id": "hd-11",
+      "name": "homedecor",
+      "title": "TIED RIBBONS Decorative Abstract Thinker Men Statue Set ",
+      "categories": "gift-sculptures",
+      "prices": "500.00",
+      "rating": 4.5,
+      "imgPath": "http://m.media-amazon.com/images/I/411ex0ExEgL._SY300_SX300_QL70_FMwebp_.jpg"
+    }
+  ],
+  "order": [
+    {
+      "id": "user01",
+      "name": "sameetha",
+      "phone": 23456678888,
+      "email": "sameethaprkash4@gmail.com",
+      "categories": "sculptures",
+      "size": "2 feet",
+      "description": "customiszed radha.."
+    }
+  ]
+}
